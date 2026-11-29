@@ -21,12 +21,12 @@ Everything behind the EroScripts post "I benchmarked 6 auto funscript generators
 
 | Name in this repo | Tool and settings |
 |---|---|
-| `goblinscript_0.6.0`, `_0.5.1`, `_0.3.0` | GoblinScript with its three models, shot-cut detection off, run on an AMD GPU build |
-| `deovr` | DeoVR's online script generator. It only takes whole videos, so the clip files are cut out of its whole-video scripts (6 videos, 32 clips). |
-| `funautoscripter_2.0.5` | FunAutoScripter 2.0.5, default settings |
-| `fungen_1` | FunGen 1 (open source Python version), mode `live_hybrid_flow`, default settings |
+| `goblinscript_0.6.0`, `_0.5.1`, `_0.3.0` | [GoblinScript](https://github.com/ofs69/GoblinScript) with its three models, shot-cut detection off, run on an AMD GPU build |
+| `deovr` | [DeoVR](https://deovr.com)'s online script generator. It only takes whole videos, so the clip files are cut out of its whole-video scripts (6 videos, 32 clips). |
+| `funautoscripter_2.0.5` | [FunAutoScripter](https://github.com/pingasAtumas/FunAutoScripter) 2.0.5, default settings |
+| `fungen_1` | [FunGen 1](https://github.com/ack00gar/FunGen-AI-Powered-Funscript-Generator) (open source Python version), mode `live_hybrid_flow`, default settings |
 | `fungen_2.7.1` | FunGen 2.7.1, run by hand in its GUI on 84 of the 115 clips |
-| `funscript-flow_default`, `_pov` | Funscript-Flow with default settings and with POV mode |
+| `funscript-flow_default`, `_pov` | [Funscript-Flow](https://github.com/Funscript-Flow/Funscript-Flow) with default settings and with POV mode |
 
 ## The numbers
 
